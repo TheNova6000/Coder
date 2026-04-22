@@ -1,4 +1,4 @@
-Flask==3.0.0
-matplotlib==3.8.2
-Pillow==10.1.0
-Werkzeug==3.0.1
+requests>=2.31.0
+rich>=13.7.0
+prompt_toolkit>=3.0.0
+duckduckgo-search>=6.1.0

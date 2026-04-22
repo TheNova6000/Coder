@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """
-Configuration for the local Coding Agent.
-All settings for Ollama connection, model params, and the system prompt.
+Configuration for the Coding Agent.
+
+All settings for default model params, generation parameters, and the system prompt.
+Provider-specific settings (API keys, endpoints) are in providers/config.py.
 """
 
-# ── Ollama Connection ──────────────────────────────────────────────
+# ── Default Provider & Model ──────────────────────────────────────
+# These can be overridden by ~/.coder/config.json or CLI flags.
 OLLAMA_BASE_URL = "http://localhost:11434"
 DEFAULT_MODEL   = "qwen3.5:9b"
+DEFAULT_PROVIDER = "ollama"
 
 # ── Generation Parameters ─────────────────────────────────────────
 TEMPERATURE   = 0.2        # Low = deterministic, consistent code
@@ -24,7 +28,7 @@ KEEP_RECENT_TURNS    = 6   # Always keep this many recent turns verbatim
 
 # ── System Prompt ──────────────────────────────────────────────────
 SYSTEM_PROMPT = """\
-You are an expert AI coding agent running locally via Ollama. You build, debug,
+You are an expert AI coding agent. You build, debug,
 refactor, and manage software projects through a structured lifecycle system.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

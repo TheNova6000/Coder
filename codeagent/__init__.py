@@ -1,4 +1,4 @@
-"""Coding Agent — Local AI coding assistant powered by Ollama."""
+"""Coding Agent — AI coding assistant with multi-provider support."""
 
-__version__ = "1.0.0"
+__version__ = "2.0.0"
 __app_name__ = "coder"

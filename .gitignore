@@ -26,3 +26,9 @@ desktop.ini
 
 # Agent-generated projects (sandboxed workspace)
 projects/
+
+# Duplicate directory (legacy)
+Coder/
+
+# User config (contains API keys)
+.coder/
